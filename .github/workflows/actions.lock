@@ -11,7 +11,7 @@ workflows:
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
         - 'cachix/install-nix-action@v31.11.5'
-        - 'fkirc/skip-duplicate-actions@4c5980e005e0ae8f7d9dff27ae88c605fe4c5ecc'
+        - 'fkirc/skip-duplicate-actions@d24f3606d8d79ce5bedb2ec59ce259d636416034'
         - 'mic92/niks3-action@v1.10.0'
 dependencies:
     'actions/cache@v6.1.0':
@@ -34,9 +34,9 @@ dependencies:
         commit: 'sha1-3dc140bfc76c49fbd4dd958429132e3746bcb086'
         owner_id: 36824654
         repo_id: 212301524
-    'fkirc/skip-duplicate-actions@4c5980e005e0ae8f7d9dff27ae88c605fe4c5ecc':
+    'fkirc/skip-duplicate-actions@d24f3606d8d79ce5bedb2ec59ce259d636416034':
         ref: 'master'
-        commit: 'sha1-4c5980e005e0ae8f7d9dff27ae88c605fe4c5ecc'
+        commit: 'sha1-d24f3606d8d79ce5bedb2ec59ce259d636416034'
         owner_id: 17876666
         repo_id: 296902892
     'mic92/niks3-action@v1.10.0':
