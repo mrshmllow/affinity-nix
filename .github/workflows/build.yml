@@ -12,7 +12,7 @@ jobs:
       should_skip: ${{ steps.skip_check.outputs.should_skip }}
     steps:
       - id: skip_check
-        uses: fkirc/skip-duplicate-actions@d24f3606d8d79ce5bedb2ec59ce259d636416034
+        uses: fkirc/skip-duplicate-actions@68d9818f695f5790eaca026a4c1531c4985ccc4b
         with:
           concurrent_skipping: "same_content_newer"
           cancel_others: "true"
